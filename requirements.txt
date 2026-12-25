@@ -5,4 +5,4 @@ python-multipart
 httpx
 huggingface-hub
 numpy
-tokenizers
+tokenizers==0.23.2
